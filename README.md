@@ -29,3 +29,43 @@ obj.show()
 
 ## Result
 Thus, the Python program to count the number of lines in the file story.txt that do not start with the letter 'T' using file handling was successfully executed, and the output was verified.
+
+# Destructor in Python
+
+This project demonstrates how to implement a **destructor** in Python using a simple class.
+
+## 🚀 Overview
+
+The program defines a class `Demo` with:
+
+- A **constructor** `__init__` that initializes an instance variable and prints a message.
+- A **destructor** `__del__` that prints a message when the object is destroyed.
+
+## 🧠 Algorithm
+
+1. Define a class named `Demo`.
+2. Inside the class, define the `__init__` method:
+   - Initialize an instance variable `status` with the value `"Alive"`.
+   - Print the value of `status`.
+3. Define the `__del__` method:
+   - Print a message indicating the object is being destroyed.
+4. Outside the class:
+   - Create an instance of the `Demo` class.
+   - Delete the object using the `del` keyword.
+## Program
+class Demo:
+    def __init__(self):
+        self.status = "Alive"
+        print(self.status)
+
+    def __del__(self):
+        print("Object is destroyed")
+
+obj = Demo()
+del obj
+
+## 🧪 Output
+<img width="1142" height="175" alt="image" src="https://github.com/user-attachments/assets/72ca8a5e-fda1-449e-ad79-bd60c89c1bb4" />
+
+## Result
+Thus, the Python program to demonstrate the destructor using the __del__() method was successfully executed, and the output was verified by displaying the messages "Alive" and "Object is destroyed".
