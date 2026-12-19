@@ -11,9 +11,21 @@ To write a Python program that creates a **Student** class with a **default cons
 5. **Execute the Program**: Instantiate the `Student` class and call the `show` method.
 
 ## 🧾 Program
+name = input("Enter student name: ")
 
-Add code here
+class Student:
+    def __init__(self):
+        self.a = name
+
+    def show(self):
+        print("This is non-parameterized constructor")
+        print("Welcome", self.a)
+
+obj = Student()
+obj.show()
 
 ## Output
+<img width="1147" height="112" alt="image" src="https://github.com/user-attachments/assets/1075f91d-da86-4eb7-bb6e-230d40e60344" />
 
 ## Result
+Thus, the Python program to count the number of lines in the file story.txt that do not start with the letter 'T' using file handling was successfully executed, and the output was verified.
